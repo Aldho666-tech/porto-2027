@@ -52,14 +52,23 @@ export default function HomeHero({ go }) {
             threshold={0}
             rootMargin="0px"
           />
-          <motion.p
-            className="hero-role"
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.35, duration: 0.7, ease }}
-          >
-            {heroHome.role}
-          </motion.p>
+          <div className="hero-role" aria-label={heroHome.role}>
+            {heroHome.role.split(' ').map((word, i) => (
+              <motion.span
+                key={i}
+                className={`hero-role-word ${word === '·' ? 'hero-role-dot' : ''}`}
+                initial={{ opacity: 0, y: 16, filter: 'blur(8px)' }}
+                animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+                transition={{
+                  delay: 0.7 + i * 0.09,
+                  duration: 0.65,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+              >
+                {word}
+              </motion.span>
+            ))}
+          </div>
         </div>
       </motion.div>
 
