@@ -73,9 +73,7 @@ export default function Navbar({ tabs, active, onChange, dark = false }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease }}
       >
-        <button className="logo" onClick={() => pick('home')} aria-label="Home">
-          <span className="logo-mark">AL</span>
-        </button>
+        <div className="nav-spacer" />
 
         <nav className="tabs" role="tablist" aria-label="Sections" onMouseLeave={() => setHovered(null)}>
           {tabs.map((t) => {
