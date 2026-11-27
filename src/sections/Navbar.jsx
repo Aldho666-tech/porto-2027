@@ -108,9 +108,6 @@ export default function Navbar({ tabs, active, onChange, dark = false }) {
         </nav>
 
         <div className="nav-right">
-          <span className="nav-time" title="Local time in Tangerang">
-            TGR {time}
-          </span>
           <Magnet padding={24} magnetStrength={5}>
             <button className="nav-cta" onClick={() => pick('contact')}>
               <i className="status-dot" />
