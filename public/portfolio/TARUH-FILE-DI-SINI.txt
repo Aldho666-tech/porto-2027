@@ -1,0 +1,30 @@
+TARUH SEMUA FOTO & VIDEO PORTOFOLIO DI FOLDER INI
+=================================================
+
+Nama file yang sudah disiapkan (tinggal timpa / tambah):
+
+FOTO PROFIL
+  profile.jpg            -> foto kamu (bulat di tengah halaman)
+
+KARYA (dipakai di src/data/portfolio.js)
+  video-1.jpg + video-1.mp4
+  video-2.jpg + video-2.mp4
+  video-3.jpg + video-3.mp4
+  ads-1.jpg   + ads-1.mp4
+  ads-2.jpg
+  ads-3.jpg
+  web-1.jpg
+  web-2.jpg
+  web-3.jpg
+
+SECTION LAIN
+  showcase-1.jpg ... showcase-4.jpg   -> card melayang di section "Content For Every Brand"
+  service-video.jpg, service-ads.jpg, service-web.jpg, service-strategy.jpg
+  contact.jpg                          -> gambar di section paling bawah
+
+Tips:
+- .jpg = cover card, .mp4 = video yang otomatis diputar saat card di-hover
+  dan diputar lengkap (dengan suara) saat card diklik.
+- Kompres video dulu (720p, < 8 MB) supaya website tetap cepat.
+- Mau nama file lain? Ubah saja path-nya di src/data/portfolio.js
+- Kalau file belum ada, card tetap tampil dengan warna gradasi.

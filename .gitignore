@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Raw / Unused heavy media (exceeds GitHub 100MB limit & Vercel limits)
+public/portfolio/Gudang Kripto/
+*Mitos Or Fakta.mp4
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+*.log
+.claude-tmp
+
+# Vercel
+.vercel

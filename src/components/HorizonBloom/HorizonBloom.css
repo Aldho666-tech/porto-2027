@@ -1,0 +1,94 @@
+/* Horizon Bloom — monochrome */
+.hb {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hb-stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.75;
+}
+
+/* lingkaran raksasa: puncaknya = garis cakrawala */
+.hb-horizon {
+  --size: 240vw;
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  width: var(--size);
+  height: var(--size);
+  margin-left: calc(var(--size) / -2);
+}
+
+/* cahaya lembar di atas cakrawala */
+.hb-glow {
+  position: absolute;
+  left: 50%;
+  top: -220px;
+  width: 90vw;
+  height: 440px;
+  margin-left: -45vw;
+  background: radial-gradient(ellipse 50% 50% at 50% 55%, rgba(255, 255, 255, 0.36), rgba(255, 255, 255, 0.1) 45%, transparent 72%);
+  filter: blur(8px);
+  animation: hb-breathe 7s ease-in-out infinite;
+}
+
+.hb-planet {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 0%, #161616 0%, #070707 12%, #050505 40%);
+  box-shadow:
+    0 -4px 22px rgba(255, 255, 255, 0.5),
+    0 -30px 100px rgba(255, 255, 255, 0.22),
+    inset 0 14px 36px rgba(255, 255, 255, 0.08);
+}
+
+/* garis tepi planet: terang di tengah, memudar ke samping */
+.hb-rim {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border-top: 2px solid rgba(255, 255, 255, 0.95);
+  -webkit-mask-image: radial-gradient(ellipse 40% 9% at 50% 0%, #000 0%, rgba(0, 0, 0, 0.7) 50%, transparent 100%);
+  mask-image: radial-gradient(ellipse 40% 9% at 50% 0%, #000 0%, rgba(0, 0, 0, 0.7) 50%, transparent 100%);
+}
+
+/* titik paling terang di puncak */
+.hb-flare {
+  position: absolute;
+  left: 50%;
+  top: -6px;
+  width: 70vw;
+  height: 14px;
+  margin-left: -35vw;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 50%, #fff 0%, rgba(255, 255, 255, 0.6) 25%, transparent 70%);
+  filter: blur(2px);
+  animation: hb-breathe 7s ease-in-out infinite;
+}
+
+@keyframes hb-breathe {
+  50% {
+    opacity: 0.72;
+  }
+}
+
+@media (max-width: 860px) {
+  .hb-horizon {
+    --size: 320vw;
+    top: 52%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hb-glow,
+  .hb-flare {
+    animation: none;
+  }
+}

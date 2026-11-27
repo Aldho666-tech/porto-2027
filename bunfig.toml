@@ -1,0 +1,8 @@
+[install]
+# simpan lockfile bun (bun.lock) dalam format teks
+saveTextLockfile = true
+exact = false
+
+[run]
+# jalankan script package.json memakai runtime Bun
+bun = true

@@ -1,0 +1,11 @@
+.split-parent {
+  display: block;
+  white-space: normal;
+  word-wrap: break-word;
+  will-change: transform, opacity;
+}
+
+.split-parent .split-char,
+.split-parent .split-word {
+  will-change: transform, opacity;
+}
