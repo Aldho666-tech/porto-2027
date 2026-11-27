@@ -73,8 +73,6 @@ export default function Navbar({ tabs, active, onChange, dark = false }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease }}
       >
-        <div className="nav-spacer" />
-
         <nav className="tabs" role="tablist" aria-label="Sections" onMouseLeave={() => setHovered(null)}>
           {tabs.map((t) => {
             const on = active === t.id;
