@@ -41,6 +41,7 @@ export const intro = {
 // Hero di Home
 export const heroHome = {
   hi: 'Hi, I am',
+  role: 'Video Editor · 3 Years Experience',
   trust: 'BNSP certified · 3+ years experience',
   tagline: ['Videos & ads that turn', 'viewers into customers'],
   cardText: '100+ projects delivered for brands, creators & property developers.',

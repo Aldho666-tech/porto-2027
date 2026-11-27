@@ -52,6 +52,14 @@ export default function HomeHero({ go }) {
             threshold={0}
             rootMargin="0px"
           />
+          <motion.p
+            className="hero-role"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.35, duration: 0.7, ease }}
+          >
+            {heroHome.role}
+          </motion.p>
         </div>
       </motion.div>
 

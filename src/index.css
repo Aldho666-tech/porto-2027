@@ -792,6 +792,17 @@ button:focus-visible .roll::after {
   color: #f1f1f1;
 }
 
+.hero-role {
+  position: absolute;
+  right: 0.4%;
+  top: calc(100% + 14px);
+  font-size: clamp(14px, 1.35vw, 20px);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.75);
+  white-space: nowrap;
+}
+
 .hero-photo-pos {
   position: absolute;
   left: 50%;
@@ -2357,6 +2368,10 @@ button:focus-visible .roll::after {
   }
   .hero-name {
     font-size: 21vw;
+  }
+  .hero-role {
+    font-size: clamp(10px, 2.8vw, 13px);
+    top: calc(100% + 4px);
   }
   .hero-photo-pos,
   .hero-photo-pos.has-cutout {
