@@ -75,9 +75,6 @@ export default function Navbar({ tabs, active, onChange, dark = false }) {
       >
         <button className="logo" onClick={() => pick('home')} aria-label="Home">
           <span className="logo-mark">AL</span>
-          <span className="logo-name">
-            <Roll>{profile.name}</Roll>
-          </span>
         </button>
 
         <nav className="tabs" role="tablist" aria-label="Sections" onMouseLeave={() => setHovered(null)}>
