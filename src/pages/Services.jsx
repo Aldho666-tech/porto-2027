@@ -2,7 +2,7 @@ import SplitText from '../components/SplitText/SplitText';
 import Reveal from '../components/Reveal/Reveal';
 import Media from '../components/Media/Media';
 import { ArrowUpRight } from '../components/Icons';
-import { services, process, pricing, profile } from '../data/site';
+import { services, process, pricing, pricingOffer, profile } from '../data/site';
 
 export default function Services() {
   return (
@@ -79,6 +79,21 @@ export default function Services() {
               </a>
             </div>
           ))}
+        </Reveal>
+        <Reveal className="rate-offer">
+          <div className="rate-offer-head">
+            <p className="label">{pricingOffer.label}</p>
+            <h3>{pricingOffer.title}</h3>
+          </div>
+          <ul className="rate-offer-list">
+            {pricingOffer.items.map((o) => (
+              <li key={o.term}>
+                <span>{o.term}</span>
+                <strong>{o.perk}</strong>
+              </li>
+            ))}
+          </ul>
+          <p className="rate-offer-note">{pricingOffer.note}</p>
         </Reveal>
       </section>
     </>

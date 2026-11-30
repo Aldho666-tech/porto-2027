@@ -270,7 +270,7 @@ export const brands = [
 export const pricing = [
   {
     name: 'Starter',
-    price: 'Rp 1,5jt',
+    price: 'Rp 2jt',
     period: '/ project',
     desc: 'Perfect for brands starting with short-form content.',
     features: ['4 short-form videos', 'Subtitles & motion text', 'Royalty-free music', '2 revision rounds'],
@@ -281,7 +281,11 @@ export const pricing = [
     price: 'Rp 4,5jt',
     period: '/ month',
     desc: 'Content + ads design for brands ready to scale.',
-    features: ['12 videos / month', 'Ad creatives & social posts', 'Meta & TikTok Ads setup', 'Monthly report', 'Priority support'],
+    features: [
+      '12 videos / month — 5 hard selling, 7 soft selling',
+      '12 feed designs (single image, no carousel)',
+      'Meta Ads setup',
+    ],
     cta: 'Most Popular',
     featured: true,
   },
@@ -294,6 +298,18 @@ export const pricing = [
     cta: "Let's Talk",
   },
 ];
+
+// Penawaran untuk kontrak jangka panjang (tampil di bawah kartu harga).
+// Silakan ubah persentase / bonusnya sesuai kebutuhan.
+export const pricingOffer = {
+  label: 'Long-term offer',
+  title: 'Commit longer, pay less.',
+  items: [
+    { term: '3-month contract', perk: '10% off every month' },
+    { term: '6-month contract', perk: '15% off every month' },
+  ],
+  note: 'Applies to the Growth package. Ask on WhatsApp to lock in the rate.',
+};
 
 // Highlight dari pengalaman kerja (bukan testimoni karangan).
 // Kalau sudah punya testimoni asli dari klien, ganti isinya di sini.
