@@ -271,9 +271,16 @@ export const pricing = [
   {
     name: 'Starter',
     price: 'Rp 2jt',
-    period: '/ project',
-    desc: 'Perfect for brands starting with short-form content.',
-    features: ['4 short-form videos', 'Subtitles & motion text', 'Royalty-free music', '2 revision rounds'],
+    period: '/ month',
+    desc: 'Consistent content to keep your brand active and growing.',
+    features: [
+      '6 videos / month — 2 hard selling, 4 soft selling',
+      '6 feed designs (single image, no carousel)',
+      'Instagram & TikTok account management',
+      'Monthly content calendar & captions',
+      'Monthly performance report',
+      '1 revision round per content',
+    ],
     cta: 'Start a Project',
   },
   {
@@ -284,7 +291,12 @@ export const pricing = [
     features: [
       '12 videos / month — 5 hard selling, 7 soft selling',
       '12 feed designs (single image, no carousel)',
-      'Meta Ads setup',
+      'Instagram & TikTok account management',
+      'Monthly content calendar & captions',
+      'Meta Ads setup — campaign, audience & pixel',
+      'Monthly performance report',
+      '2 revision rounds per content',
+      'Ad budget not included',
     ],
     cta: 'Most Popular',
     featured: true,
